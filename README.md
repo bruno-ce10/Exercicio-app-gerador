@@ -15,9 +15,11 @@ Projeto desenvolvido durante meus estudos de Front-End com o objetivo de pratica
 
 ## ✨ Funcionalidades
 
-- Buscar conselhos aleatórios
+- Geração aleatória de conselhos
+- Contador de conselhos gerados
+- Animações suaves na troca de conselhos
 - Interface responsiva
-- Consumo de API utilizando Fetch
+- HTML5, CSS3 e JavaScript
 
 ## 🔗 Links
 
